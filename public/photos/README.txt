@@ -1,0 +1,3 @@
+Drop your photos here (jpg / png / webp), e.g. 1.jpg, 2.jpg ...
+Then reference them in src/config.js as "/photos/1.jpg".
+Tip: resize to ~1200px wide so the page loads fast.
