@@ -6,8 +6,13 @@
 
 const config = {
   // ---------- The basics ----------
+<<<<<<< HEAD
   herName: "Menadi",
   yourName: "Kevin",
+=======
+  herName: "Sara",
+  yourName: "Alex",
+>>>>>>> 1ae7413d2ea6a1413eb3d487cef34222e43e13f5
   pageTitle: "Something for you, Sara", // text on the browser tab
 
   // Her date of birth (used for her age and the "it's today" check)
